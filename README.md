@@ -97,3 +97,9 @@ Windows may retain device instances for hardware or virtual devices that were pr
 This project was developed with assistance from AI tools. The project owner reviewed and directed the implementation. Users should review the source code and evaluate the risks before running system-management operations.
 
 本專案使用 AI 工具協助開發，並由專案擁有者審閱及指導實作。執行系統管理操作前，使用者仍應自行檢視原始碼並評估相關風險。
+
+## License / 授權
+
+This project is licensed under the [MIT License](LICENSE).
+
+本專案採用 [MIT License](LICENSE) 授權。
