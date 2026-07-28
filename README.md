@@ -11,6 +11,7 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 ### 功能
 
 - 圖形化操作介面。
+- 可透過右上角按鈕切換中文與英文介面。
 - 掃描目前未連接的 PnP 裝置。
 - 依裝置類別分組，例如網路介面卡、藍牙及 USB。
 - 可展開或收合各個分類。
@@ -30,7 +31,7 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 
 ### 使用方式
 
-1. 從 repository 或 Releases 下載 `GhostDevices_v5.1.exe`，也可以下載 `Ghost Devices.PS1`。
+1. 從 repository 或 Releases 下載 `GhostDevices_v5.2.exe`，也可以下載 `Ghost Devices.PS1`。
 2. 開啟程式並接受 Windows 的系統管理員權限提示。
 3. 按下「掃描裝置」。
 4. 展開分類並勾選要移除的裝置。
@@ -53,6 +54,7 @@ Windows may retain device instances for hardware or virtual devices that were pr
 ### Features
 
 - Graphical user interface.
+- Chinese and English interface selectable from the button in the upper-right corner.
 - Scans for currently non-present PnP devices.
 - Groups results by device class, such as network adapters, Bluetooth, and USB.
 - Expandable and collapsible device categories.
@@ -72,7 +74,7 @@ Windows may retain device instances for hardware or virtual devices that were pr
 
 ### Usage
 
-1. Download `GhostDevices_v5.1.exe` from the repository or Releases. Alternatively, download `Ghost Devices.PS1`.
+1. Download `GhostDevices_v5.2.exe` from the repository or Releases. Alternatively, download `Ghost Devices.PS1`.
 2. Open the application and accept the Windows administrator privilege prompt.
 3. Select **Scan devices**.
 4. Expand the categories and select the devices to remove.
@@ -89,3 +91,9 @@ Windows may retain device instances for hardware or virtual devices that were pr
 - [Viewing hidden and non-present devices — Microsoft Learn](https://learn.microsoft.com/windows-hardware/drivers/install/viewing-hidden-devices)
 - [PnPUtil command syntax — Microsoft Learn](https://learn.microsoft.com/windows-hardware/drivers/devtest/pnputil-command-syntax)
 - [How devices and driver packages are uninstalled — Microsoft Learn](https://learn.microsoft.com/windows-hardware/drivers/install/how-devices-and-driver-packages-are-uninstalled)
+
+## AI-assisted development / AI 輔助開發
+
+This project was developed with assistance from AI tools. The project owner reviewed and directed the implementation. Users should review the source code and evaluate the risks before running system-management operations.
+
+本專案使用 AI 工具協助開發，並由專案擁有者審閱及指導實作。執行系統管理操作前，使用者仍應自行檢視原始碼並評估相關風險。
