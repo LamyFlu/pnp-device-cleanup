@@ -1,0 +1,11 @@
+# Local builds and backups
+/.local-builds/
+/*.exe
+
+# Temporary release files
+/.release-*-temp/
+
+# PowerShell and editor artifacts
+*.log
+*.tmp
+.vscode/
