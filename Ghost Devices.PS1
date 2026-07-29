@@ -314,6 +314,11 @@ function Invoke-Scan {
             [void]$deviceTree.Items.Add($groupItem)
         }
 
+        # 掃描完成後預設選取所有找到的隱形裝置。
+        foreach ($check in $script:deviceChecks) {
+            $check.IsChecked = $true
+        }
+
         if ($ghostDevices.Count -eq 0) {
             $emptyText.Text = Get-Text 'NoneFound'
             $emptyText.Visibility = 'Visible'

@@ -16,6 +16,7 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 - 依裝置類別分組，例如網路介面卡、藍牙及 USB。
 - 可展開或收合各個分類。
 - 可個別勾選裝置，或使用「全選／取消全選」。
+- 掃描完成後預設選取所有找到的裝置，仍可取消不想移除的項目。
 - 使用 Windows 內建的 `pnputil /remove-device` 移除選取的裝置實例。
 - 顯示處理成功與失敗的數量，完成後自動重新掃描。
 - 啟動時自動要求系統管理員權限。
@@ -31,7 +32,7 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 
 ### 使用方式
 
-1. 從 repository 或 Releases 下載 `GhostDevices_v5.2.exe`，也可以下載 `Ghost Devices.PS1`。
+1. 從 repository 或 Releases 下載最新版本的 EXE，也可以下載 `Ghost Devices.PS1`。
 2. 開啟程式並接受 Windows 的系統管理員權限提示。
 3. 按下「掃描裝置」。
 4. 展開分類並勾選要移除的裝置。
@@ -59,6 +60,7 @@ Windows may retain device instances for hardware or virtual devices that were pr
 - Groups results by device class, such as network adapters, Bluetooth, and USB.
 - Expandable and collapsible device categories.
 - Individual device selection with a Select All / Clear All toggle.
+- Selects all detected devices by default after scanning; unwanted items can still be cleared individually.
 - Removes selected device instances with the built-in Windows `pnputil /remove-device` command.
 - Reports successful and failed operations, then scans again when processing finishes.
 - Requests administrator privileges automatically at startup.
@@ -74,7 +76,7 @@ Windows may retain device instances for hardware or virtual devices that were pr
 
 ### Usage
 
-1. Download `GhostDevices_v5.2.exe` from the repository or Releases. Alternatively, download `Ghost Devices.PS1`.
+1. Download the latest EXE from the repository or Releases. Alternatively, download `Ghost Devices.PS1`.
 2. Open the application and accept the Windows administrator privilege prompt.
 3. Select **Scan devices**.
 4. Expand the categories and select the devices to remove.
