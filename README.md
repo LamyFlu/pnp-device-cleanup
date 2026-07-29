@@ -1,6 +1,6 @@
 # PnP Device Cleanup for Windows
 
-[中文](#中文) | [English](#english)
+[中文](#中文) | [English](#english) | [Releases](https://github.com/LamyFlu/pnp-device-cleanup/releases)
 
 ## 中文
 
@@ -32,7 +32,7 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 
 ### 使用方式
 
-1. 從 repository 或 Releases 下載最新版本的 EXE，也可以下載 `Ghost Devices.PS1`。
+1. 從 [Releases](https://github.com/LamyFlu/pnp-device-cleanup/releases/latest) 下載最新版本的 EXE，也可以使用 [`src/Ghost Devices.PS1`](src/Ghost%20Devices.PS1)。
 2. 開啟程式並接受 Windows 的系統管理員權限提示。
 3. 按下「掃描裝置」。
 4. 展開分類並勾選要移除的裝置。
@@ -43,6 +43,18 @@ Windows 可能保留曾經連接過、但目前未出現在系統中的裝置實
 - Windows 10 版本 2004 或更新版本，或 Windows 11。
 - 使用 PowerShell 原始碼時需要 Windows PowerShell 5.1 或更新版本。
 - 系統管理員權限。
+
+### 專案目錄
+
+```text
+.
+├── assets/    圖示及專案素材
+├── src/       PowerShell 原始碼
+├── LICENSE    MIT License
+└── README.md  專案說明
+```
+
+編譯完成的 EXE 統一放在 [GitHub Releases](https://github.com/LamyFlu/pnp-device-cleanup/releases)，不存放於主分支。
 
 ---
 
@@ -76,7 +88,7 @@ Windows may retain device instances for hardware or virtual devices that were pr
 
 ### Usage
 
-1. Download the latest EXE from the repository or Releases. Alternatively, download `Ghost Devices.PS1`.
+1. Download the latest EXE from [Releases](https://github.com/LamyFlu/pnp-device-cleanup/releases/latest). Alternatively, use [`src/Ghost Devices.PS1`](src/Ghost%20Devices.PS1).
 2. Open the application and accept the Windows administrator privilege prompt.
 3. Select **Scan devices**.
 4. Expand the categories and select the devices to remove.
@@ -87,6 +99,18 @@ Windows may retain device instances for hardware or virtual devices that were pr
 - Windows 10 version 2004 or later, or Windows 11.
 - Windows PowerShell 5.1 or later when running the PowerShell source.
 - Administrator privileges.
+
+### Repository layout
+
+```text
+.
+├── assets/    Icons and project assets
+├── src/       PowerShell source
+├── LICENSE    MIT License
+└── README.md  Project documentation
+```
+
+Compiled executables are distributed through [GitHub Releases](https://github.com/LamyFlu/pnp-device-cleanup/releases) and are not stored on the main branch.
 
 ## References
 
